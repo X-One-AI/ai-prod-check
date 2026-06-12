@@ -3,7 +3,7 @@
 ## Intake
 
 - Priority: P3
-- Status: deferred decision repository
+- Status: v0.1.0 deferred decision and candidate-routing repository
 - Positioning: AI application production-readiness checks, kept as a deferred source for rules and articles.
 - Primary route: Product -> Architecture -> Expert/Security -> QA -> Implementation -> Completion readiness
 
@@ -38,6 +38,8 @@ Keep useful readiness ideas without creating a shallow generic checklist product
 - The first production surface is local-first or review-first, not a hosted dashboard by default.
 - Reports, packets, indexes, or labs must be redaction-safe by design.
 - Every risky claim links to evidence, rule logic, or an explicit limitation.
+- The repository has an explicit defer decision explaining why no standalone CLI ships now.
+- Candidate readiness ideas have destination, evidence requirement, and status.
 
 ## Architecture Brief
 
@@ -50,7 +52,7 @@ Keep useful readiness ideas without creating a shallow generic checklist product
 ### Data Flow
 
 ```text
-input evidence -> normalize -> redact -> evaluate -> render reviewable artifact
+readiness idea -> intake questions -> absorb / article / watch / reject
 ```
 
 ### Risks
@@ -61,17 +63,17 @@ input evidence -> normalize -> redact -> evaluate -> render reviewable artifact
 
 ## QA Plan
 
-- Unit-test redaction and normalization before rule or report expansion.
-- Add positive and negative fixtures for every behavior boundary.
-- Verify generated artifacts do not include raw secrets.
+- Verify every kept candidate has evidence requirements and a destination.
+- Verify the README does not imply a standalone product exists.
+- Verify deferred scope remains aligned with Safe Agent Operations.
 - Keep bilingual README guidance aligned.
 
 ## Implementation Plan
 
-1. Keep this foundation branch small and reviewable.
-2. Add the first executable surface only after the missing inputs are resolved or explicitly skipped.
-3. Use feature branches named `feat/<scope>` or `docs/<scope>`.
-4. Use Conventional/Angular commits such as `feat: add packet schema` or `docs: clarify deferred scope`.
+1. Keep this as a decision repository until reopen criteria are met.
+2. Route concrete candidates into existing X-One projects before adding standalone behavior.
+3. Use feature branches named `docs/<scope>`.
+4. Use Conventional/Angular commits such as `docs: clarify deferred scope`.
 5. Never push directly to `main`; open a pull request from the feature branch.
 
 ## Skipped Inputs

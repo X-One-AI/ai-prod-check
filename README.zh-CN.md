@@ -6,15 +6,17 @@ AI 应用生产就绪检查，但暂缓为独立产品，仅沉淀规则和文�
 
 ## 状态
 
-`P3` - deferred decision repository。
+`v0.1.0` - deferred decision 和 candidate-routing repository。
 
 ## 目的
 
-Keep useful readiness ideas without creating a shallow generic checklist product.
+保留有价值的 readiness 想法，但不创建浅层泛 checklist 产品。
 
 ## 第一生产化表面
 
-Decision log and candidate rule backlog feeding mcp-audit or articles.
+Decision log 和 candidate rule backlog：后续流入 `mcp-audit`、`agent-pr-evidence`、`agent-failure-packet` 或文章。
+
+v0.1.0 明确不做 standalone CLI。
 
 ## 必要证据
 
@@ -22,6 +24,10 @@ Decision log and candidate rule backlog feeding mcp-audit or articles.
 - article candidates
 - defer/merge decisions
 - evidence requirements
+
+## 决策
+
+除非出现重复用户证据，证明需要一个狭窄、证据驱动的 checker，否则 `ai-prod-check` 不应成为独立产品。当前候选项通过 [Defer Decision](./docs/defer-decision.md)、[Candidate Backlog](./docs/candidate-backlog.md) 和 [Review Runbook](./docs/review-runbook.md) 分流。
 
 ## 非目标
 
@@ -40,6 +46,9 @@ Decision log and candidate rule backlog feeding mcp-audit or articles.
 ## 文档
 
 - [产品基础](./docs/product-foundation.md)
+- [Defer Decision](./docs/defer-decision.md)
+- [Candidate Backlog](./docs/candidate-backlog.md)
+- [Review Runbook](./docs/review-runbook.md)
 - [OPT Overlay](./ops/opt-overlay.md)
 - [生产约束](./ops/constraints/production.md)
 - [主入口约束](./ops/constraints/main-entry.md)
