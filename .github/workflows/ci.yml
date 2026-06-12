@@ -19,12 +19,21 @@ jobs:
           test -f README.zh-CN.md
           test -f AGENTS.md
           test -f docs/product-foundation.md
+          test -f docs/defer-decision.md
+          test -f docs/candidate-backlog.md
+          test -f docs/review-runbook.md
           test -f ops/opt-overlay.md
           test -f ops/constraints/production.md
           test -f ops/constraints/main-entry.md
           test -f ops/skills/evolution.md
           grep -q "README.zh-CN.md" README.md
           grep -q "README.md" README.zh-CN.md
+          grep -q "not a standalone CLI" README.md
+          grep -q "standalone CLI" README.zh-CN.md
+          grep -q "Do not build" docs/defer-decision.md
+          grep -q "Absorb Criteria" docs/defer-decision.md
+          grep -q "Agent PR lacks verification evidence" docs/candidate-backlog.md
+          grep -q "Decision Outcomes" docs/review-runbook.md
           grep -q "Do not modify OPT" ops/opt-overlay.md
           grep -q "Work on feature branches only" ops/opt-overlay.md
           grep -q "not a demo" ops/constraints/production.md

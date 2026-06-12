@@ -6,7 +6,7 @@ AI application production-readiness checks, kept as a deferred source for rules 
 
 ## Status
 
-`P3` - deferred decision repository.
+`v0.1.0` - deferred decision and candidate-routing repository.
 
 ## Purpose
 
@@ -14,7 +14,9 @@ Keep useful readiness ideas without creating a shallow generic checklist product
 
 ## First Production Surface
 
-Decision log and candidate rule backlog feeding mcp-audit or articles.
+Decision log and candidate rule backlog feeding `mcp-audit`, `agent-pr-evidence`, `agent-failure-packet`, or articles.
+
+This repository is intentionally not a standalone CLI in v0.1.0.
 
 ## Required Evidence
 
@@ -22,6 +24,10 @@ Decision log and candidate rule backlog feeding mcp-audit or articles.
 - article candidates
 - defer/merge decisions
 - evidence requirements
+
+## Decision
+
+`ai-prod-check` should not become a standalone product unless repeated user evidence proves a narrow, evidence-backed checker is needed. Until then, candidates are routed through [Defer Decision](./docs/defer-decision.md), [Candidate Backlog](./docs/candidate-backlog.md), and [Review Runbook](./docs/review-runbook.md).
 
 ## Non-Goals
 
@@ -40,6 +46,9 @@ Inputs that require user or real-world data are recorded in `../x-one-skipped-in
 ## Docs
 
 - [Product Foundation](./docs/product-foundation.md)
+- [Defer Decision](./docs/defer-decision.md)
+- [Candidate Backlog](./docs/candidate-backlog.md)
+- [Review Runbook](./docs/review-runbook.md)
 - [OPT Overlay](./ops/opt-overlay.md)
 - [Production Constraints](./ops/constraints/production.md)
 - [Main Entry Constraints](./ops/constraints/main-entry.md)
