@@ -2,6 +2,8 @@
 
 Languages: English | [中文](./README.zh-CN.md)
 
+> This is a decision repository, not an active product build. It exists to absorb, reject, or route ideas back into the released Safe Agent Operations tools.
+
 AI application production-readiness checks, kept as a deferred source for rules and articles.
 
 ## Status
@@ -28,6 +30,8 @@ This repository is intentionally not a standalone CLI in v0.1.0.
 ## Decision
 
 `ai-prod-check` should not become a standalone product unless repeated user evidence proves a narrow, evidence-backed checker is needed. Until then, candidates are routed through [Defer Decision](./docs/defer-decision.md), [Candidate Backlog](./docs/candidate-backlog.md), and [Review Runbook](./docs/review-runbook.md).
+
+New ideas should be classified as `absorb`, `article`, `watch`, or `reject`.
 
 ## Non-Goals
 
