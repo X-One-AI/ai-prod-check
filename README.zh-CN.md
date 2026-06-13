@@ -2,6 +2,8 @@
 
 语言： [English](./README.md) | 中文
 
+> 这是一个决策仓库，不是活跃产品构建；它用于吸收、拒绝想法，或将想法路由回已经发布的 Safe Agent Operations 工具。
+
 AI 应用生产就绪检查，但暂缓为独立产品，仅沉淀规则和文章。
 
 ## 状态
@@ -28,6 +30,8 @@ v0.1.0 明确不做 standalone CLI。
 ## 决策
 
 除非出现重复用户证据，证明需要一个狭窄、证据驱动的 checker，否则 `ai-prod-check` 不应成为独立产品。当前候选项通过 [Defer Decision](./docs/defer-decision.md)、[Candidate Backlog](./docs/candidate-backlog.md) 和 [Review Runbook](./docs/review-runbook.md) 分流。
+
+新想法应分类为 `absorb`、`article`、`watch` 或 `reject`。
 
 ## 非目标
 
