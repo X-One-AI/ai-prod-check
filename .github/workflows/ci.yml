@@ -20,6 +20,7 @@ jobs:
           test -f AGENTS.md
           test -f docs/product-foundation.md
           test -f docs/defer-decision.md
+          test -f docs/governance-contract.md
           test -f docs/candidate-backlog.md
           test -f docs/review-runbook.md
           test -f ops/opt-overlay.md
@@ -31,6 +32,8 @@ jobs:
           grep -q "not a standalone CLI" README.md
           grep -q "standalone CLI" README.zh-CN.md
           grep -q "Do not build" docs/defer-decision.md
+          grep -q "Absorption Contract" docs/governance-contract.md
+          grep -q "Rejection Contract" docs/governance-contract.md
           grep -q "Absorb Criteria" docs/defer-decision.md
           grep -q "Agent PR lacks verification evidence" docs/candidate-backlog.md
           grep -q "Decision Outcomes" docs/review-runbook.md

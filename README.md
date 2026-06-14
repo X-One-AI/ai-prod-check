@@ -51,6 +51,7 @@ Inputs that require user or real-world data are recorded in `../x-one-skipped-in
 
 - [Product Foundation](./docs/product-foundation.md)
 - [Defer Decision](./docs/defer-decision.md)
+- [Governance Contract](./docs/governance-contract.md)
 - [Candidate Backlog](./docs/candidate-backlog.md)
 - [Review Runbook](./docs/review-runbook.md)
 - [OPT Overlay](./ops/opt-overlay.md)

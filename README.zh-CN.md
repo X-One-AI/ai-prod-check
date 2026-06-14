@@ -51,6 +51,7 @@ v0.1.0 明确不做 standalone CLI。
 
 - [产品基础](./docs/product-foundation.md)
 - [Defer Decision](./docs/defer-decision.md)
+- [Governance Contract](./docs/governance-contract.md)
 - [Candidate Backlog](./docs/candidate-backlog.md)
 - [Review Runbook](./docs/review-runbook.md)
 - [OPT Overlay](./ops/opt-overlay.md)

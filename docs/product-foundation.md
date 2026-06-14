@@ -40,6 +40,7 @@ Keep useful readiness ideas without creating a shallow generic checklist product
 - Every risky claim links to evidence, rule logic, or an explicit limitation.
 - The repository has an explicit defer decision explaining why no standalone CLI ships now.
 - Candidate readiness ideas have destination, evidence requirement, and status.
+- Governance defines how candidates are absorbed, rejected, watched, or converted into article outlines.
 
 ## Architecture Brief
 
@@ -72,9 +73,10 @@ readiness idea -> intake questions -> absorb / article / watch / reject
 
 1. Keep this as a decision repository until reopen criteria are met.
 2. Route concrete candidates into existing X-One projects before adding standalone behavior.
-3. Use feature branches named `docs/<scope>`.
-4. Use Conventional/Angular commits such as `docs: clarify deferred scope`.
-5. Never push directly to `main`; open a pull request from the feature branch.
+3. Run the governance contract before each related core-tool release.
+4. Use feature branches named `docs/<scope>`.
+5. Use Conventional/Angular commits such as `docs: clarify deferred scope`.
+6. Never push directly to `main`; open a pull request from the feature branch.
 
 ## Skipped Inputs
 
